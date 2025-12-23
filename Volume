@@ -1,0 +1,19 @@
+class Box{
+    double width, height, depth, vol; //data members
+    void getvolume() {  //method
+        width=10;
+        height=20;
+        depth=11.5;
+        vol=width*height*depth;
+    }
+    void display() {   //method
+        System.out.println("Volume of a box is = " +vol);
+    }
+}
+ class Volume{
+    public static void main(String[] args){
+        Box obj=new Box();   //creating instance of a class box
+        obj.getvolume();    //calling member function using object
+        obj.display();
+    }
+}
